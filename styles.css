@@ -328,3 +328,5 @@
 @media(prefers-reduced-motion:reduce){
   .orbit-ring-2,.orbit-glow,.orbit-logo,.brand-tile::after{animation:none!important}
 }
+
+.lang a{display:inline-flex;align-items:center;justify-content:center;min-width:36px;min-height:31px;padding:5px 8px}.lang a svg,.footer-inner span a svg{display:block;width:25px;height:17px;border-radius:2px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
